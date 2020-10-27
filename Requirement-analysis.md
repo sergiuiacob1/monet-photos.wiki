@@ -32,3 +32,11 @@ Requirements:
 </figure>
 <br>
 <br>
+
+<figure>
+  <img src="https://raw.githubusercontent.com/sergiuiacob1/monet-photos/main/architecture/interactions_diagram.png">
+  <figcaption>Interactions diagram for the entire application</figcaption>
+</figure>
+<br>
+<br>
+
