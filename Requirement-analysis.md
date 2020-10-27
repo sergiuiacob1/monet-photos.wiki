@@ -9,7 +9,11 @@ From our analysis, these are the module requirements:
 5. Must offer sharing functionalities: the transformation result should be able to be used as a standalone photo afterwards
 
 ## REST API service
-The REST API service will be implemented in Python using Flask Framework. Also, to deploy it we will use Google Cloud Platform, using App Engine Service.
+The REST API service will be implemented in Python using Flask Framework. Also, to deploy it we will use Google Cloud Platform, using App Engine Service. 
+
+From our analysis, these are the module requirements:
+1. Must be secured against DDoS attacks.
+2. Must limit the size of the image, to avoid overflow for the server.
 
 ## Image transformation module
 Implemented in python, will
