@@ -16,4 +16,4 @@ From our analysis, these are the module requirements:
 2. Must limit the size of the image, to avoid overflow for the server.
 
 ## Image transformation module
-Implemented in python, will
+Implemented in python, will consist of a neural network that will apply the Monet filter on a provided picture. This neural network will be implemented as a cycle-GAN and will be trained on a collection of 300 pictures representing paintings of Monet. These images have a size of 256x256 pixels. The resulting network will be evaluated as part of (this)[https://www.kaggle.com/c/gan-getting-started/overview] Kaggle competition
