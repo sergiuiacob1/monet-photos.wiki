@@ -13,7 +13,8 @@ The REST API service will be implemented in Python using Flask Framework. Also, 
 
 From our analysis, these are the module requirements:
 1. Must be secured against DDoS attacks.
-2. Must limit the size of the image, to avoid overflow for the server.
+2. Must limit the byte size of the image, to avoid overflow for the server.
+3. Must ensure that the input/output image shape is a square where the edge is a multiple of 256 pixels.
 
 ## Image transformation module
 Implemented in python, will consist of a neural network that will apply the Monet filter on a provided picture. This neural network will be implemented as a cycle-GAN and will be trained on a collection of 300 pictures representing paintings of Monet. These images have a size of 256x256 pixels. The resulting network will be evaluated as part of [this](https://www.kaggle.com/c/gan-getting-started/overview/evaluation) Kaggle competition by using Fréchet Inception Distances, which is a common technique to validate GAN networks.
@@ -21,8 +22,9 @@ Implemented in python, will consist of a neural network that will apply the Mone
 Requirements:
 1. Must be able to apply the Monet effect on a picture, regardless of size and without losing quality;
 2. Must obtain a FID score below 40.5;
-3. Must be able to apply the transformation itself in less that a second;
-4. 
+3. Must be able to apply the transformation itself in less than a second;
+4. Must be able to accept different image formats;
+5. Must send the image encrypted.
 
 
 # Diagrams
