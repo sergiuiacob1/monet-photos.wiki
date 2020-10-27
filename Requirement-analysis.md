@@ -23,3 +23,12 @@ Requirements:
 2. Must obtain a FID score below 40.5;
 3. Must be able to apply the transformation itself in less that a second;
 4. 
+
+
+# Diagrams
+<figure>
+  <img src="https://raw.githubusercontent.com/sergiuiacob1/monet-photos/main/architecture/use_case_diagram.png">
+  <figcaption>Use case diagram for the whole application</figcaption>
+</figure>
+<br>
+<br>
