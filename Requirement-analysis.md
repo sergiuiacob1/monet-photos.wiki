@@ -42,3 +42,16 @@ Requirements:
 <br>
 <br>
 
+<figure>
+  <img src="https://github.com/sergiuiacob1/monet-photos/blob/main/architecture/backend%20class%20diagram.png">
+  <figcaption>Class diagram for image transformation module</figcaption>
+</figure>
+<br>
+<br>
+
+<figure>
+  <img src="https://github.com/sergiuiacob1/monet-photos/blob/main/architecture/mobile_class_diagram.png">
+  <figcaption>Class diagram for the mobile application</figcaption>
+</figure>
+<br>
+<br>
