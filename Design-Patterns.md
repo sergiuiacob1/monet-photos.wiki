@@ -2,6 +2,7 @@
 * Strategy to select the image from either camera or gallery;
 * Business Logic Component - shares state between UI components;
 * Observer - used by BLoC to notify UI components about changes in state;
+* Decorator - apply image effects to the transformed image;
 
 # REST API service
 Flask design patterns:
