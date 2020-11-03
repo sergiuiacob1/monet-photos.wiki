@@ -1,9 +1,16 @@
 # Mobile app
+* Strategy to select the image from either camera or gallery;
+* Business Logic Component - shares state between UI components;
+* Observer - used by BLoC to notify UI components about changes in state;
 
 # REST API service
+* Factory - used by Flask to create the routes via annotations;
+* Builder - used to create http responses;
+* Singleton to generate the server;
+* State - used to differentiate behaviour between states;
+* Observer - used for logging;
 
-# Python backend
-* Memento to serialize models
-* Builder to construct http responses
-* Singleton for request handler
-* Façade - used by the Pytorch machine learning framework
+# Image transformation module
+* Memento to serialize models;
+* Decorator - used to select the style transfer to apply;
+* Façade - used by the Pytorch machine learning framework.
