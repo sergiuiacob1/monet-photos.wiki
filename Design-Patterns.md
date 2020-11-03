@@ -3,6 +3,7 @@
 * Business Logic Component - shares state between UI components;
 * Observer - used by BLoC to notify UI components about changes in state;
 * Decorator - apply image effects to the transformed image;
+* Memento - save history of the transformed images;
 
 # REST API service
 Flask design patterns:
