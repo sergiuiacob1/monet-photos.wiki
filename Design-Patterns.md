@@ -14,6 +14,6 @@ Flask design patterns:
 
 # Image transformation module
 * Memento to serialize models;
-* Decorator - used to select the style transfer to apply;
+* Factory Method - used to construct neural networks for different types of style transfer;
 * Façade - used by the Pytorch machine learning framework;
 * Adapter - convert image to neural network input and vice-versa.
