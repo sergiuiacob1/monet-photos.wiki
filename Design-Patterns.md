@@ -4,7 +4,8 @@
 * Observer - used by BLoC to notify UI components about changes in state;
 
 # REST API service
-* Factory - used by Flask to create the routes via annotations;
+Flask design patterns:
+* Factory - used to create the routes via annotations;
 * Builder - used to create http responses;
 * Singleton to generate the server;
 * State - used to differentiate behaviour between states;
